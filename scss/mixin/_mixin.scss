@@ -240,6 +240,15 @@ section .container {
         }
     }
 
+    &.TYPESCRIPT {
+        div {
+            background-color: #3178C6;
+        }
+        p {
+            color: #3178C6;
+        }
+    }
+
     div {
         width: 114px;
         height: 114px;

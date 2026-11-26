@@ -71,7 +71,7 @@ html(lang="en")
                     p About me
                 .content 
                     p(class = "ele" class= "top")= "<p>"
-                    p #[span Hello!] #[br] My name is #[span Aymen], and I’m a passionate front-end developer who enjoys building clean, modern, and responsive web interfaces using #[span HTML / Pug], #[span CSS / SCSS / Tailwind], and #[span JavaScript / React] and #[span Git]. #[br] I love transforming ideas into interactive and visually appealing digital experiences. #[br] I’m highly motivated, detail-oriented, and constantly improving my skills through hands-on projects and real-world practice. I believe in writing organized, maintainable code and always push myself to learn new techniques and tools. #[br] When I’m not coding, you’ll usually find me exploring UI ideas, learning new design patterns, or improving my workflow. I enjoy challenging myself and discovering better ways to build fast and beautiful websites.
+                    p #[span Hello!] #[br] My name is #[span Aymen], and I’m a passionate front-end developer who enjoys building clean, modern, and responsive web interfaces using #[span HTML / Pug], #[span CSS / SCSS / Tailwind], and #[span JavaScript / React / Typescript] and #[span Git]. #[br] I love transforming ideas into interactive and visually appealing digital experiences. #[br] I’m highly motivated, detail-oriented, and constantly improving my skills through hands-on projects and real-world practice. I believe in writing organized, maintainable code and always push myself to learn new techniques and tools. #[br] When I’m not coding, you’ll usually find me exploring UI ideas, learning new design patterns, or improving my workflow. I enjoy challenging myself and discovering better ways to build fast and beautiful websites.
                     p(class = "ele" class= "bottom")= "</p>"
                 .img
         section(class = "Skills")
@@ -83,10 +83,10 @@ html(lang="en")
                 .field 
                     i(class = "fa-solid fa-desktop")
                     p web developement
-                    p HTML PUG CSS SCSS TAILWIND JS REACT GIT
+                    p HTML PUG CSS SCSS TAILWIND JS TYPESCRIPT REACT GIT 
                 .grid-skills 
                     +skill-two("fa-brands fa-html5","HTML",'html')
-                    div(class = "skill PUG")
+                    div(class = "skill PUG") 
                         div 
                             img(src="./img/pug.png", alt="")
                         p PUG
@@ -96,6 +96,7 @@ html(lang="en")
                     +skill-two("fa-brands fa-node-js","JS")
                     +skill-two("fa-brands fa-react","REACT")
                     +skill-two("fa-brands fa-git-alt","GIT")
+                    +skill-two("fa-brands fa-typescript","TYPESCRIPT")
         section(class = "Works")
             .back
             .container 

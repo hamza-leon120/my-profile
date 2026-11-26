@@ -195,6 +195,12 @@ section .container {
 .skill.GIT p {
   color: #F05032;
 }
+.skill.TYPESCRIPT div {
+  background-color: #3178C6;
+}
+.skill.TYPESCRIPT p {
+  color: #3178C6;
+}
 .skill div {
   width: 114px;
   height: 114px;
@@ -626,7 +632,8 @@ header .container .fa-solid.fa-bars {
   .Skills .container .grid-skills {
     grid-template-columns: repeat(2, auto);
     grid-template-rows: repeat(3, auto);
-    gap: 94px 36px;
+    gap: 94px 0px;
+    justify-content: center;
   }
 }
 
