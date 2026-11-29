@@ -29,7 +29,7 @@ html(lang="en")
                         li certificates 
                         li Contact
                     ul 
-                        li: i(class = "fa-brands fa-github")
+                        li: i(class = "fa-brands fa-github git")
                         li: i(class = "fa-brands fa-linkedin-in linkedin")
                         li: i(class = "fa-brands fa-instagram instagram")
                 i(class = "fa-solid fa-bars")
@@ -59,7 +59,7 @@ html(lang="en")
                         h1 Hey #[br] My name is #[span Aymen], #[br] I'm front-end developer
                         p(class = "ele" class= "bottom")= "</h1>"
                         p(class = "ele" class= "top")= "<p>"
-                        p I help business grow by crafting amazing web experiences. If you’re looking for a developer that likes to get stuff done,
+                        p Hi, I'm Aymen. I'm a self-taught front-end developer who builds clean, responsive interfaces with React, TypeScript, and Tailwind. I care about readable code and good user experience. I'm currently looking for a remote junior role, and I also take freelance projects.
                         p(class = "ele" class= "bottom")= "</p>"
                         .talk
                             p let’s talk
@@ -109,38 +109,45 @@ html(lang="en")
                         i(class = "fa-solid fa-angle-left")
                     .slide
                         .print
-                            +project("./img/Publish-Ninja-Screenshot.png","https://hamza-leon120.github.io/Publish-Ninja/")
+                            p e-commerce store
+                            +project("./img/Screenshot 2026-11-26 234223.png","https://hamza-leon120.github.io/e-commerce-store/","https://github.com/hamza-leon120/e-commerce-store")
+                            p Powered by
+                            .ski
+                                +skill-two("fa-brands fa-react","REACT")
+                                +skill-two("fa-brands fa-typescript","TS")
+                                +skill-two("fa-brands fa-sass","SCSS")
+                        .print
+                            p Publish Ninja
+                            +project("./img/Publish-Ninja-Screenshot.png","https://hamza-leon120.github.io/Publish-Ninja/","https://github.com/hamza-leon120/Publish-Ninja")
                             p Powered by
                             .ski
                                 +skill-two("fa-brands fa-react","REACT")
                                 +skill-two("fa-brands fa-tailwind-css","TAILWIND")
                         .print
-                            +project("./img/Screenshotpng.png","https://hamza-leon120.github.io/e-commerce/")
+                            p column
+                            +project("./img/Screenshot.png","https://hamza-leon120.github.io/column/","https://github.com/hamza-leon120/column")
                             p Powered by
                             .ski
                                 +skill-two("fa-brands fa-react","REACT")
                                 +skill-two("fa-brands fa-sass","SCSS")
                         .print
-                            +project("./img/Screenshot.png","https://hamza-leon120.github.io/column/")
+                            p WiSchool
+                            +project("./img/Screensho-t.png","https://hamza-leon120.github.io/WiSchool/","https://github.com/hamza-leon120/WiSchool")
                             p Powered by
                             .ski
                                 +skill-two("fa-brands fa-react","REACT")
                                 +skill-two("fa-brands fa-sass","SCSS")
                         .print
-                            +project("./img/Screensho-t.png","https://hamza-leon120.github.io/WiSchool/")
-                            p Powered by
-                            .ski
-                                +skill-two("fa-brands fa-react","REACT")
-                                +skill-two("fa-brands fa-sass","SCSS")
-                        .print
-                            +project("./img/Screenshot (2).png","https://hamza-leon120.github.io/Get-in-touch/")
+                            p Get In Touch
+                            +project("./img/Screenshot (2).png","https://hamza-leon120.github.io/Get-in-touch/","https://github.com/hamza-leon120/Get-in-touch")
                             p Powered by
                             .ski
                                 +skill-two("fa-brands fa-html5","HTML",'html')
                                 +skill-two("fa-brands fa-sass","SCSS")
                                 +skill-two("fa-brands fa-node-js","JS")
                         .print
-                            +project("./img/Screenshot-light.png","https://hamza-leon120.github.io/ROLEX-website/")
+                            p ROLEX Website
+                            +project("./img/Screenshot-light.png","https://hamza-leon120.github.io/ROLEX-website/","https://github.com/hamza-leon120/ROLEX-website")
                             p Powered by
                             .ski
                                 div(class = "skill PUG")
@@ -149,7 +156,8 @@ html(lang="en")
                                     p PUG
                                 +skill-two("fa-brands fa-sass","SCSS")
                         .print
-                            +project("./img/Screenshot.jpg","https://hamza-leon120.github.io/-Velocity-Sportswear-Modern-Sportswear-Landing-Page/")
+                            p Velocity Sportswear
+                            +project("./img/Screenshot.jpg","https://hamza-leon120.github.io/-Velocity-Sportswear-Modern-Sportswear-Landing-Page/","https://github.com/hamza-leon120/-Velocity-Sportswear-Modern-Sportswear-Landing-Page")
                             p Powered by
                             .ski
                                 div(class = "skill PUG")
@@ -158,7 +166,8 @@ html(lang="en")
                                     p PUG
                                 +skill-two("fa-brands fa-sass","SCSS")
                         .print
-                            +project("./img/Screenshot-3.jpg","https://hamza-leon120.github.io/-Digital-Assessor/")
+                            p Digital Assessor
+                            +project("./img/Screenshot-3.jpg","https://hamza-leon120.github.io/-Digital-Assessor/","https://github.com/hamza-leon120/-Digital-Assessor")
                             p Powered by
                             .ski
                                 div(class = "skill PUG")
@@ -167,7 +176,8 @@ html(lang="en")
                                     p PUG
                                 +skill-two("fa-brands fa-css3-alt","CSS")
                         .print
-                            +project("./img/Screenshot-2.jpg","https://hamza-leon120.github.io/TechInnov/")
+                            p TechInnov
+                            +project("./img/Screenshot-2.jpg","https://hamza-leon120.github.io/TechInnov/","https://github.com/hamza-leon120/TechInnov")
                             p Powered by
                             .ski
                                 +skill-two("fa-brands fa-html5","HTML",'html')
@@ -190,13 +200,14 @@ html(lang="en")
             .container 
                 +start()
                 +title("Contact")
-                p(class = "p-title") I'm always eager to explore new opportunities and take on exciting projects. If you have a project in mind, or just want to say hi, feel free to send me a message.
+                p(class = "p-title") Looking for a front-end developer for your team or your next project? I'm available for remote junior roles and freelance work. Let's talk.
                 .send 
                     p Send me a message
                 .socials
-                    +social("fa-regular fa-envelope","email")
-                    +social("fa-brands fa-linkedin-in","linkedin")
-                    +social("fa-brands fa-instagram","instagram")
+                    +social("fa-regular fa-envelope","Email")
+                    +social("fa-brands fa-linkedin-in","LinkedIn")
+                    +social("fa-brands fa-github","GitHub")
+                    +social("fa-brands fa-instagram","Instagram")
         .up 
             i(class = "fa-solid fa-up-long")
         .percentage

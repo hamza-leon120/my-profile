@@ -379,7 +379,7 @@ header {
             display: grid;
             grid-template-columns: repeat(5,auto);
             grid-template-rows: auto;
-            gap: 90px;
+            gap: 80px;
             @include media(max-medium) {
                 grid-template-columns: repeat(2,auto);
                 grid-template-rows:  repeat(3,auto);
@@ -442,6 +442,10 @@ header {
                 .print {
                     width: inherit;
                     transition: 0.5s transform;
+                    > p:first-child {
+                        font-size: 30px;
+                        font-weight: bold;
+                    }
                     .project {
                         width: inherit;
                         position: relative;
@@ -464,43 +468,55 @@ header {
                         }
                         .link {
                             position: absolute;
-                            right: 18%;
+                            right: 12%;
                             top: 14%;
-                            border-bottom: 2px solid $color-three;
                             height: 36px;
-                            width: 154px;
+                            width: 220px;
+                            display: flex;
+                            justify-content: space-between;
                             @include media (max-medium){
-                                top: 11%;
-                                right: 16%;
+                                top: 12%;
+                                right: 9%;
+                                width: 200px;
                             }
                             @include media (mobail) {
-                                width: 105px;
+                                width: 140px;
                                 height: 25px;
                                 top: 8%;
-                                right: 13%;
+                                right: 5%;
                             }
-                            p {
-                                display: inline-block;
-                                a {
-                                    text-decoration: none;
-                                    color: $color-two;
-                                    font-size: 24px;
-                                    @include media (mobail){
-                                        font-size: 16px;
+                            div {
+                                p {
+                                    display: inline-block;
+                                    border-bottom: 4px solid $color-three;
+                                    padding-bottom: 4px;
+                                    a {
+                                        text-decoration: none;
+                                        color: $color-two;
+                                        font-size: 24px;
+                                        @include media (max-medium) {
+                                            font-size: 22px;
+                                        }
+                                        @include media (mobail){
+                                            font-size: 16px;
+                                        }
                                     }
                                 }
-                            }
-                            i {
-                                color: $color-two;
-                                font-size: 23px;
-                                position: absolute;
-                                top: 20px;
-                                right: -24px;
-                                transform: rotate(-20deg);
-                                @include media (mobail) {
-                                    font-size: 18px;
-                                    top: 11px;
-                                    right: -21px;
+                                i {
+                                    color: $color-two;
+                                    font-size: 23px;
+                                    position: relative;
+                                    top: 15px;
+                                    left: 5px;
+                                    transform: rotate(-20deg);
+                                    @include media (max-medium) {
+                                        font-size: 20px;
+                                    }
+                                    @include media (mobail) {
+                                        font-size: 18px;
+                                        top: 11px;
+                                        right: -21px;
+                                    }
                                 }
                             }
                         }
@@ -596,7 +612,7 @@ header {
         margin-top: 40px;
         display: flex;
         justify-content: space-around;
-        @include media(mobail) {
+        @include media(max-medium) {
             flex-direction: column;
             align-items: center;
             
@@ -610,8 +626,9 @@ header {
             display: flex;
             justify-content: center;
             align-items: center;
-            @include media(mobail) {
+            @include media(max-medium) {
                 margin-bottom: 25px;
+                width: 90%;
             }
             p {
                 color: $color-three;

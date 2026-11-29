@@ -104,20 +104,22 @@ linkedin.forEach(function (ele) {
         window.open("https://www.linkedin.com/in/hamza-aymen/")
     })
 })
-const github = document.querySelector(".fa-brands.fa-github")
-github.addEventListener("click", function () {
-    window.open("https://github.com/hamza-leon120")
-})
 const email = document.querySelectorAll(".email")
 email.forEach(function (ele) {
     ele.addEventListener("click", function () {
         window.location.href = "mailto:haymen20@gmail.com";
     })
 })
-let instagram = document.querySelectorAll(".instagram")
+const instagram = document.querySelectorAll(".instagram")
 instagram.forEach(function (ele) {
     ele.addEventListener("click", function () {
         window.open("https://www.instagram.com/hmzdeveloper/")
+    })
+})
+const git = document.querySelectorAll(".git")
+git.forEach(function (ele) {
+    ele.addEventListener("click", function () {
+        window.open("https://github.com/hamza-leon120")
     })
 })
 const up = document.querySelector(".up")

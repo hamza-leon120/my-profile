@@ -240,7 +240,8 @@ section .container {
         }
     }
 
-    &.TYPESCRIPT {
+    &.TYPESCRIPT,
+    &.TS {
         div {
             background-color: #3178C6;
         }

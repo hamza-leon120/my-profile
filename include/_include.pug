@@ -30,14 +30,18 @@ mixin skill-two(i,skill)
             i(class = i)
         p= skill
 
-mixin project(src,link)
+mixin project(src,linkone,linktwo)
     .project 
         img(src="./img/Dual-screen.jpg", alt="alt")
         img(src="./img/Web-1.jpg", alt="" class = 'left')
         img(src= src, alt="" class = 'right' class = "project-img")
         .link 
-            p: a(href = link) View Website
-            i(class = "fa-solid fa-arrow-pointer")
+            div
+                p: a(href = linkone) Live
+                i(class = "fa-solid fa-arrow-pointer")
+            div
+                p: a(href = linktwo) Code
+                i(class = "fa-solid fa-arrow-pointer")
 
 mixin social(i,name)
     div(class = "social" class = name)
